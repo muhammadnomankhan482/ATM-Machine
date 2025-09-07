@@ -88,7 +88,6 @@ input[type="password"]:focus {
   outline: none;
 }
 
-/* Buttons */
 button {
   background: #007bff;
   color: #fff;
@@ -112,7 +111,6 @@ button:active {
   transform: scale(0.97);
 }
 
-/* Hidden containers default */
 #pinContainer,
 #userContainer,
 #withdrawAmountContainer,
@@ -120,7 +118,6 @@ button:active {
   display: none;
 }
 
-/* Animation */
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -129,5 +126,29 @@ button:active {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+#userContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+#userContainer button {
+  flex: 1 1 45%; 
+  min-width: 140px;
+}
+
+@media (max-width: 600px) {
+  #userContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #userContainer button {
+    width: 100%;
+    max-width: 280px; 
   }
 }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Welcome To ATM</h1>
+    <div id="mainContainer">
+        <div id="headingConatiner">
+            <h3 id="heading">Insert Your Card</h3>
+            <button onclick="inserted()" id="inserted">Inserted</button>
+        </div>
+        <div id="pinContainer" style="display: none;">
+            <label for="Enter Your Pin">Enter Your Pin</label>
+            <input type="password" placeholder="Enter Your Pin" id="pinCheck" value="">
+            <button onclick="pinSubmit()">Submit</button>
+        </div>
+        <div id="userContainer" style="display: none;">
+            <button onclick="balanceInquery()">Balance Inquary</button>
+            <button onclick="withdrawAmount()">Withdraw Amount</button>
+            <button onclick="depositAmount()">Deposit</button>
+            <button onclick="backToPinContainer()">Back</button>
+        </div>
+    </div>
+    <div id="withdrawAmountContainer" style="display: none;">
+        <label for="Enter Withdrawel Amount">Enter Withdrawel Amount</label>
+        <input type="number" id="withdrawInput">
+        <button onclick="withdraw()">Withdraw</button>
+        <button onclick="backToMenu()">Back</button>
+    </div>
+    <div id="depositAmountContainer" style="display: none;">
+        <label for="Enter Deposit Amount">Enter Deposit Amount</label>
+        <input type="number" id="depositInput">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="backToMenu()">Back</button>
+    </div>
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+
+</html>

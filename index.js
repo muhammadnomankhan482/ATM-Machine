@@ -57,6 +57,22 @@ function withdrawAmount() {
 }
 function withdraw() {
     var withdrawInput = document.getElementById("withdrawInput");
+    if (withdrawInput.value === "") {
+        Swal.fire({
+            title: `Please Enter Withdraw Amount!`,
+            width: 600,
+            padding: "3em",
+            color: "#716add",
+            background: "#fff url(/images/trees.png)",
+            backdrop: `
+        rgba(0,0,123,0.4)
+        url("/images/nyan-cat.gif")
+        left top
+        no-repeat
+      `
+        });
+        return;
+    }
     var total = parseInt(withdrawInput.value);
     userBalance -= total;
     Swal.fire({
@@ -83,6 +99,22 @@ function depositAmount() {
 
 function deposit() {
     var depositInput = document.getElementById("depositInput");
+    if (depositInput.value === "") {
+        Swal.fire({
+            title: `Please Enter Deposit Amount!`,
+            width: 600,
+            padding: "3em",
+            color: "#716add",
+            background: "#fff url(/images/trees.png)",
+            backdrop: `
+        rgba(0,0,123,0.4)
+        url("/images/nyan-cat.gif")
+        left top
+        no-repeat
+      `
+        });
+        return;
+    }
     var total2 = parseInt(depositInput.value);
     userBalance += total2;
     Swal.fire({
